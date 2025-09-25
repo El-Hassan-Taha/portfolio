@@ -19,6 +19,7 @@
             <ul class="nav-menu fade-in delay-200" id="navMenu">
                 <li><a href="#home" class="nav-link fade-in delay-300">Home</a></li>
                 <li><a href="#about" class="nav-link fade-in delay-400">About</a></li>
+                <li><a href="#education" class="nav-link fade-in delay-450">Education</a></li>
                 <li><a href="#experience" class="nav-link fade-in delay-500">Experience</a></li>
                 <li><a href="#projects" class="nav-link fade-in delay-600">Projects</a></li>
                 <li><a href="#skills" class="nav-link fade-in delay-700">Skills</a></li>
@@ -44,31 +45,32 @@
                     <p class="hero-tagline fade-in-up delay-300">Building scalable enterprise solutions with C#, ASP.NET Core, and modern web technologies</p>
                     <a href="#projects" class="cta-button fade-in-up delay-400">View My Work</a>
                 </div>
-                <div class="hero-image fade-in delay-500">
-                    <!-- Professional Developer SVG Illustration -->
-                     
-                    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" style="stop-color:#64ffda;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#0a192f;stop-opacity:1" />
-                            </linearGradient>
-                        </defs>
-                        <circle cx="200" cy="200" r="150" fill="url(#gradient)" opacity="0.1"/>
-                        <rect x="120" y="150" width="160" height="100" rx="5" fill="#112240" stroke="#64ffda" stroke-width="2"/>
-                        <rect x="130" y="160" width="140" height="80" rx="3" fill="#0a192f"/>
-                        <text x="200" y="195" font-family="monospace" font-size="14" fill="#64ffda" text-anchor="middle">&lt;code /&gt;</text>
-                        <text x="200" y="215" font-family="monospace" font-size="10" fill="#8892b0" text-anchor="middle">Building Solutions</text>
-                        <rect x="170" y="260" width="60" height="5" rx="2" fill="#64ffda"/>
-                        <circle cx="150" cy="200" r="3" fill="#64ffda" opacity="0.8">
-                            <animate attributeName="cy" values="200;180;200" dur="2s" repeatCount="indefinite"/>
-                        </circle>
-                        <circle cx="250" cy="180" r="3" fill="#64ffda" opacity="0.8">
-                            <animate attributeName="cy" values="180;200;180" dur="2s" repeatCount="indefinite"/>
-                        </circle>
-                    </svg>
-                </div>
-            </div>
+        <div class="hero-image fade-in delay-500"> 
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+            <!-- التدرج اللوني الخلفي -->
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#64ffda;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#0a192f;stop-opacity:1" />
+            </linearGradient>
+
+            <!-- قص الصورة بشكل دائرة -->
+            <clipPath id="circleView">
+                <circle cx="200" cy="200" r="150"/>
+            </clipPath>
+            </defs>
+
+            <!-- خلفية الدائرة -->
+            <circle cx="400" cy="200" r="150" fill="url(#gradient)" opacity="0.2"/>  
+
+            <!-- صورتك جوا الدائرة -->
+            <image 
+            href="me.png" 
+            x="50" y="50" 
+            width="300" height="300" 
+            clip-path="url(#circleView)"
+            class="me-image-animated"/>
+        </svg>
         </div>
     </section>
 
@@ -78,7 +80,7 @@
             <div class="about-content">
                 <h2 class="section-title fade-in-up delay-100">About Me</h2>
                 <p class="about-text fade-in-up delay-200">
-                    I'm a passionate Full Stack .NET Developer currently pursuing my Bachelor's degree in Computers & Artificial Intelligence at Damietta University. With a strong foundation in software engineering and a deep commitment to building impactful applications, I specialize in creating robust, scalable solutions using the Microsoft technology stack.
+                    I'm a dedicated professional with a strong foundation in core computer science principles. My journey through personal projects and hands-on experience has sharpened my analytical thinking and problem-solving skills, especially through real-world software development. As an aspiring .NET backend developer, I enjoy designing efficient APIs, building scalable systems, and writing clean, maintainable code using C#, the .NET ecosystem, and ASP.NET Core MVC. I’m constantly exploring new tools, frameworks, and best practices to stay ahead in backend development. Whether it’s building a reliable backend service or solving complex technical challenges, I bring a mindset of continuous improvement and curiosity to every task.
                 </p>
                 <p class="about-text fade-in-up delay-300">
                     My journey in tech has been marked by intensive hands-on training at prestigious institutions like DEPI and ITI, where I've honed my skills in ASP.NET Core, Entity Framework, and modern web technologies. Beyond just coding, I'm driven by the challenge of solving real-world problems through technology, whether it's optimizing database queries, architecting RESTful APIs, or crafting intuitive user interfaces.
@@ -87,21 +89,30 @@
                     As a competitive programmer and ECPC participant, I bring strong algorithmic thinking and problem-solving capabilities to every project. I also share my knowledge as an instructor, helping others master problem-solving strategies and competitive programming techniques. I'm seeking opportunities to contribute to meaningful software projects where I can apply my technical expertise while continuing to grow within a collaborative team environment.
                 </p>
                 <div class="about-highlights">
-                    <div class="highlight-card reveal delay-500">
-                        <i class="fas fa-graduation-cap"></i>
-                        <h3>Academic Excellence</h3>
-                        <p>Pursuing B.Sc. in Computers & AI with focus on cutting-edge technologies</p>
+
+    <!-- =============== EDUCATION SECTION =============== -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="education-main" style="width:100%;margin:0 auto;padding:2rem 1rem 2rem 1rem;text-align:center;">
+                <i class="fas fa-graduation-cap" style="font-size:2.5rem;color:#64ffda;"></i>
+                <h2 style="font-size:2.5rem;color:#64ffda;margin-bottom:0.5rem;">B.Sc. in Computers &amp; AI</h2>
+                <h3 style="font-size:1.5rem;color:#e6f1ff;margin-bottom:0.5rem;">Focus on cutting-edge technologies</h3>
+                <h3 style="font-size:1.5rem;color:#e6f1ff;margin-bottom:1.2rem;">Grade: 3.3</h3>
+                <div class="education-skills" style="display:flex;flex-direction:column;align-items:center;gap:1.2rem;max-width:600px;margin:0 auto;">
+                    <div class="education-skill" style="background:#112240;border-radius:10px;padding:1rem 2rem;box-shadow:0 4px 12px -4px #021c2b;display:flex;align-items:center;gap:1rem;font-size:1.15rem;color:#64ffda;width:100%;max-width:500px;">
+                        <i class="fas fa-trophy" style="font-size:1.5rem;color:#64ffda;"></i>
+                        <strong style="color:#64ffda;">Competitive Programming</strong>
+                        <span style="color:#e6f1ff;">ECPC participant with expertise in algorithms and data structures</span>
                     </div>
-                    <div class="highlight-card reveal delay-600">
-                        <i class="fas fa-trophy"></i>
-                        <h3>Competitive Programming</h3>
-                        <p>ECPC participant with expertise in algorithms and data structures</p>
+                    <div class="education-skill" style="background:#112240;border-radius:10px;padding:1rem 2rem;box-shadow:0 4px 12px -4px #021c2b;display:flex;align-items:center;gap:1rem;font-size:1.15rem;color:#64ffda;width:100%;max-width:500px;">
+                        <i class="fas fa-chalkboard-teacher" style="font-size:1.5rem;color:#64ffda;"></i>
+                        <strong style="color:#64ffda;">Knowledge Sharing</strong>
+                        <span style="color:#e6f1ff;">Instructor for problem-solving and competitive programming</span>
                     </div>
-                    <div class="highlight-card reveal delay-700">
-                        <i class="fas fa-chalkboard-teacher"></i>
-                        <h3>Knowledge Sharing</h3>
-                        <p>Instructor for problem-solving and competitive programming</p>
-                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
                 </div>
             </div>
         </div>
