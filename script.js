@@ -167,7 +167,8 @@ themeToggle.addEventListener('click', () => {
     body.classList.toggle('light-mode');
 
     const icon = themeToggle.querySelector('i');
-    icon.style.transform = 'rotate(0deg)';
+    icon.style.transition = 'transform 0.6s cubic-bezier(0.4,0.2,0.2,1), color 0.5s cubic-bezier(0.4,0.2,0.2,1)';
+    icon.style.transform = 'scale(1.15) rotate(0deg)';
 
     setTimeout(() => {
         if(body.classList.contains('light-mode')) {
@@ -175,8 +176,12 @@ themeToggle.addEventListener('click', () => {
         } else {
             icon.className = 'fas fa-moon';
         }
-        icon.style.transform = 'rotate(360deg)';
+    icon.style.transform = 'scale(1.15) rotate(360deg)';
     }, 50);
+
+    setTimeout(() => {
+    icon.style.transform = 'scale(1)';
+    }, 650);
 
     localStorage.setItem('theme', body.classList.contains('light-mode') ? 'light' : 'dark');
 });

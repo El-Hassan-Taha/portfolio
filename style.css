@@ -100,38 +100,42 @@ body {
     background: linear-gradient(120deg, #64ffda 0%, #0a192f 50%, #6a82fb 100%);
     background-size: 200% 200%;
     animation: aurora-gradient 8s ease-in-out infinite;
+}
+
 body.light-mode {
-    --primary-bg: #f5fafd;
-    --secondary-bg: #eaf6fb;
-    --text-primary: #e0e0ff;
-    --text-secondary: #7a8ca6;
-    --accent-color: #0096c7;
-    --accent-hover: #64ffda;
-    --card-bg: rgba(234, 246, 251, 0.95);
-    --shadow: rgba(0, 119, 182, 0.08);
-    --highlight-neon-pink: #ff6ec7;
-    --highlight-neon-cyan: #00f0ff;
-    --highlight-neon-yellow: #fffa65;
-    background: linear-gradient(120deg, #eaf6fb 0%, #f5fafd 50%, #0096c7 100%);
+    --primary-bg: #f8faff;
+    --secondary-bg: #e8f2ff;
+    --text-primary: #2d3748;
+    --text-secondary: #4a5568;
+    --accent-color: #64ffda;
+    --accent-hover: #4cd9c0;
+    --card-bg: rgba(232, 242, 255, 0.9);
+    --shadow: rgba(45, 55, 72, 0.1);
+    --highlight-neon-pink: #e53e3e;
+    --highlight-neon-cyan: #0694a2;
+    --highlight-neon-yellow: #d69e2e;
+    background: linear-gradient(120deg, #64ffda 0%, #e8f2ff 50%, #6a82fb 100%);
     background-size: 200% 200%;
     animation: aurora-gradient 8s ease-in-out infinite;
+}
+
 /* Neon highlight utility classes for important text */
 .highlight-neon-pink {
     color: var(--highlight-neon-pink);
     font-weight: 700;
-    text-shadow: 0 0 8px var(--highlight-neon-pink), 0 0 2px #fff;
+    text-shadow: 0 0 8px var(--highlight-neon-pink), 0 0 2px rgba(255, 255, 255, 0.5);
 }
+
 .highlight-neon-cyan {
     color: var(--highlight-neon-cyan);
     font-weight: 700;
-    text-shadow: 0 0 8px var(--highlight-neon-cyan), 0 0 2px #fff;
+    text-shadow: 0 0 8px var(--highlight-neon-cyan), 0 0 2px rgba(255, 255, 255, 0.5);
 }
+
 .highlight-neon-yellow {
     color: var(--highlight-neon-yellow);
     font-weight: 700;
-    text-shadow: 0 0 8px var(--highlight-neon-yellow), 0 0 2px #fff;
-}
-}
+    text-shadow: 0 0 8px var(--highlight-neon-yellow), 0 0 2px rgba(255, 255, 255, 0.5);
 }
 @keyframes aurora-gradient {
     0% {
@@ -178,7 +182,7 @@ a:hover, a:focus {
 
 .section-title {
     font-size: 2.5rem;
-    color: var(--text-primary);
+    color: #000000;
     margin-bottom: 3rem;
     position: relative;
     display: inline-block;
@@ -788,21 +792,24 @@ footer {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    transition: all var(--transition-medium);
+    transition: background-color 0.5s cubic-bezier(0.4,0.2,0.2,1), box-shadow 0.5s cubic-bezier(0.4,0.2,0.2,1), border-color 0.5s cubic-bezier(0.4,0.2,0.2,1);
     z-index: 999;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 16px rgba(100,255,218,0.15), 0 2px 8px rgba(0,0,0,0.10);
+    backdrop-filter: blur(2px);
+    border-width: 2.5px;
 }
 
 #themeToggle:hover, #themeToggle:focus {
-    transform: scale(1.1);
-    box-shadow: 0 5px 15px rgba(100, 255, 218, 0.4);
+    transform: scale(1.08);
+    box-shadow: 0 8px 24px rgba(100,255,218,0.25);
     outline: none;
+    border-color: var(--accent-hover);
 }
-#themeToggle svg {
-    width: 10px;
-    height: 10px;
-    fill: var(--accent-color);
-    transition: fill var(--transition-medium);
+#themeToggle i {
+    font-size: 1.3rem !important;
+    color: var(--accent-color);
+    transition: color 0.5s cubic-bezier(0.4,0.2,0.2,1), transform 0.5s cubic-bezier(0.4,0.2,0.2,1);
+    filter: drop-shadow(0 0 8px var(--accent-color));
 }
 
 /* =============== LIGHT MODE STYLES =============== */
@@ -864,6 +871,10 @@ body.light-mode .contact-links a {
 body.light-mode #themeToggle {
     background: var(--secondary-bg);
     border-color: var(--accent-color);
+}
+body.light-mode #themeToggle i {
+    color: var(--accent-hover);
+    filter: drop-shadow(0 0 8px var(--accent-hover));
 }
 
 /* =============== RESPONSIVE DESIGN =============== */
